@@ -1,0 +1,62 @@
+[
+  {
+    "img": "/assets/img/beignet",
+    "nom": "Beignet",
+    "prix": 1500,
+    "categorie": "dessert"
+  },
+  {
+    "img": "/assets/img/boisson-1",
+    "nom": "Boisson",
+    "prix": 1000,
+    "categorie": "boisson"
+  },
+  {
+    "img": "/assets/img/hamburger",
+    "nom": "Hamburger",
+    "prix": 2500,
+    "categorie": "food"
+  },
+  {
+    "img": "/assets/img/frite-1",
+    "nom": "Frite",
+    "prix": 1200,
+    "categorie": "food"
+  },
+  {
+    "img": "/assets/img/gateau",
+    "nom": "Gâteau",
+    "prix": 2700,
+    "categorie": "dessert"
+  },
+  {
+    "img": "/assets/img/poulet-panne",
+    "nom": "Poulet panne",
+    "prix": 3500,
+    "categorie": "food"
+  },
+  {
+    "img": "/assets/img/salade",
+    "nom": "Salade",
+    "prix": 1900,
+    "categorie": "autre"
+  },
+  {
+    "img": "/assets/img/jus-orange",
+    "nom": "Jus d'orange",
+    "prix": 800,
+    "categorie": "boisson"
+  },
+  {
+    "img": "/assets/img/smoothie",
+    "nom": "Smoothie",
+    "prix": 1500,
+    "categorie": "dessert"
+  },
+  {
+    "img": "/assets/img/soupe",
+    "nom": "Soupe",
+    "prix": 2300,
+    "categorie": "autre"
+  }
+]

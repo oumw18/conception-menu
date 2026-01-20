@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Djiguiya - Fast Food</title>
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#"><img src="/assets/img/logo.png" alt="logo" class="logo"/></a>
+      <nav>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">A propos</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="panier">
+        <img
+          src="/assets/icon/sac-de-courses.png"
+          alt="icon-sac"
+          class="icon-sac"
+          onclick="affichePanier()"
+        />
+        <span id="panier-quantite">0</span>
+        <div class="panier-article hidden">
+          <div class="vide">
+           Votre panier est vide 
+          </div>
+          <div class="article-ajoute">
+            <!-- Article ajoute -->
+          </div>
+          <div class="montant-total">
+            <h3>TOTAL : <span>0</span> F</h3>
+          </div>
+          <button class="btn-cmd">Commande</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h1 class="titre-page">Menu</h1>
+        <div class="filtre">
+          <button class="selection" data-filter="tout">Tout</button>
+          <button data-filter="food">Food</button>
+          <button data-filter="dessert">Dessert</button>
+          <button data-filter="boisson">Boisson</button>
+          <button data-filter="autre">Autre</button>
+        </div>
+
+        <div class="menu">
+          <!-- Affichage des plats -->
+        </div>
+      </section>
+    </main>
+     <script src="script.js"></script>
+  </body>
+</html>
